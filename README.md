@@ -11,5 +11,3 @@ Dear reader,
 - 💃 Interests: blues dancing, intentional community, authentic relating.
 
 May you be happy. May you be healthy. May you be free from suffering. May you live with ease. 🖖
-
-![Loren's GitHub stats](https://github-readme-stats.vercel.app/api?username=lorensr&count_private=true&show_icons=true&theme=radical&include_all_commits=yes&custom_title=Loren%27s%20GitHub%20Stats)
